@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Studio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+  <div class="app">
+
+    <header>
+      <div class="logo">✦ Social Media Studio</div>
+      <div class="subtitle">Powered by Cuemath</div>
+    </header>
+
+    <main>
+      <div class="input-section">
+
+        <label>What's your content idea?</label>
+
+        <textarea id="ideaInput"
+          placeholder="e.g. Why kids forget what they learn..."></textarea>
+
+        <div class="format-row">
+          <span class="format-label">Format:</span>
+
+          <div class="format-buttons">
+            <button class="format-btn active" data-format="square" onclick="setFormat('square')">⬜ Post (1:1)</button>
+            <button class="format-btn" data-format="story" onclick="setFormat('story')">📱 Story (9:16)</button>
+          </div>
+        </div>
+
+        <button class="generate-btn" onclick="generateCarousel()">
+          <span id="btnText">✨ Generate Carousel</span>
+        </button>
+
+      </div>
+
+      <div id="output"></div>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
